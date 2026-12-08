@@ -13,7 +13,7 @@ Jumaa, Haji Mzeri-34222/T.2024
 
 
 ## How to Run
-1. Open https://dartpad.dev
+1. Open programiz.com/dart/online-compiler
 2. Copy code from question_1/main.dart
 3. Paste and click Run
 4. Repeat for question_2 to question_5
