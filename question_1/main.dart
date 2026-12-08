@@ -1,0 +1,1 @@
+Write a Dart program that stores a student's name, registration number, age, and marks obtained in five subjects. Calculate and display the total marks, average marks, and student's examination results.
