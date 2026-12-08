@@ -1,16 +1,16 @@
 void main() {
-  List<String> names = ["Jumaa", "Elia", "Irene", "Lio", "Rahim", "Lulu", "Rozalia", "Nasma", "Mercy", "Daniel"];
-  for (name in names) {
-     print(name);
+  List<String> students = ["Jumaa", "Elia", "Irene", "Lio", "Rahim", "Lulu", "Rozalia", "Nasma", "Mercy", "Daniel"];
+  for (student in students) {
+     print(student);
   }
   String searchName = "Rahim";
-  if (names.contains(SearchName)) {
+  if (students.contains(SearchName)) {
     print("$SearchName found in the list");
   } else {
     print("$SearchName not found");
   }
 
-  names.sort();
-  print("Sorted Names:");
-  print(names);
+  students.sort();
+  print("Sorted Student Names:");
+  print(students);
 }
